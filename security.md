@@ -23,7 +23,7 @@
 
 <!-- బటన్ 1 -->
 <div align="center">
-  <a href="https://share.google/8fdEofOTq2weZT0a1">
+  <a href="https://share.google/A8p1fs8puqnVjwAcE">
     <img src="https://img.shields.io/badge/DOWNLOAD-F57C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F57C00" alt="Download" />
   </a>
 </div>
@@ -201,7 +201,7 @@
 
 <!-- బటన్ 2 -->
 <div align="center">
-  <a href="https://share.google/8fdEofOTq2weZT0a1">
+  <a href="https://share.google/A8p1fs8puqnVjwAcE">
     <img src="https://img.shields.io/badge/DOWNLOAD-F57C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F57C00" alt="Download" />
   </a>
 </div>
@@ -320,7 +320,7 @@ Office 2013–2026 మరియు Microsoft 365.
 
 <!-- బటన్ 3 -->
 <div align="center">
-  <a href="https://share.google/8fdEofOTq2weZT0a1">
+  <a href="https://share.google/A8p1fs8puqnVjwAcE">
     <img src="https://img.shields.io/badge/DOWNLOAD-F57C00?style=for-the-badge&logo=google&labelColor=1A1A1A&color=F57C00" alt="Download" />
   </a>
 </div>
